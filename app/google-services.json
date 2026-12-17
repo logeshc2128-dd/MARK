@@ -1,0 +1,17 @@
+{
+  "project_info": {
+    "project_number": "910525542202",
+    "project_id": "mark-assistant-77d7a",
+    "storage_bucket": "mark-assistant-77d7a.firebasestorage.app"
+  },
+  "client": [{
+    "client_info": {
+      "mobilesdk_app_id": "1:910525542202:android:3f27124ce0346d31ae2a03",
+      "android_client_info": { "package_name": "com.mark.assistant" }
+    },
+    "oauth_client": [],
+    "api_key": [{ "current_key": "AIzaSyCurpOgRmrLPod0JHgGrhLlHM4e3hs5RCU" }],
+    "services": { "appinvite_service": { "other_platform_oauth_client": [] } }
+  }],
+  "configuration_version": "1"
+}
